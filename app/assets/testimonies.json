@@ -1,0 +1,9 @@
+{
+	"data": [
+		{
+			"name": "Sujetx Primero",
+			"discipline": [1, 2, 3],
+			"testimony": "example text"
+		}
+	]
+}

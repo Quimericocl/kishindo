@@ -6,8 +6,8 @@ export default defineConfig({
 		presetIcons(),
 		presetWebFonts({
 			fonts: {
-				sans: {
-					name: 'Lato',
+				asimovian: {
+					name: 'Asimovian',
 					weights: [400]
 				}
 			}
